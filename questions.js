@@ -14,7 +14,7 @@ questions = [
         "question": "AI will directly cause the death of most, or all, humans.",
         "effect": {
             "doom": 10,
-            "desi": 0,
+            "desi": -5,
             "inev": 5,
             "adop": 0,
             "govt": 0,
@@ -90,7 +90,7 @@ questions = [
         {
         "question": "AI usage in the arts provides undeniably positive outcomes.",
         "effect": {
-            "doom": 0,
+            "doom": -5,
             "desi": 10,
             "inev": 0,
             "adop": 10,
@@ -101,7 +101,7 @@ questions = [
         {
         "question": "AI will free up time for workers to persue hobbies.",
         "effect": {
-            "doom": 0,
+            "doom": -5,
             "desi": 10,
             "inev": 0,
             "adop": 5,
@@ -146,7 +146,7 @@ questions = [
         "question": "AI will replace humanity.",
         "effect": {
             "doom": -10,
-            "desi": 0,
+            "desi": -5,
             "inev": 10,
             "adop": 5,
             "govt": -10,
