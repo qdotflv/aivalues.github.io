@@ -1,7 +1,7 @@
 <head>
 <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700|Roboto:400,700" rel="stylesheet">
 <link href='style.css' rel='stylesheet' type='text/css'>
-<title>8values Quiz</title>
+<title>aivalues Quiz</title>
 <link rel="icon" type="x-icon" href="icon.png">
 <link rel="shortcut icon" type="x-icon" href="icon.png">
 <meta charset="utf-8">
@@ -17,7 +17,7 @@
 <script type="application/javascript"
         src="questions.js">
 </script>
-<h1>8values</h1>
+<h1>aivalues</h1>
 <hr>
 <h2 style="text-align:center;" id="question-number">Loading...</h2>
 <p class="question" id="question-text"></p>
@@ -48,19 +48,23 @@ stats"></a></div></noscript>
 
 <!-- JavaScript for the test itself -->
 <script>
-    var max_econ, max_dipl, max_govt, max_scty; // Max possible scores
-    max_econ = max_dipl = max_govt = max_scty = 0;
-    let econ_array = new Array(questions.length);
-    let dipl_array = new Array(questions.length);
+    var max_doom, max_desi, max_inev, max_adop, max_govt, max_stat; // Max possible scores
+    max_doom = max_desi = max_inev = max_adop, max_govt, max_stat = 0;
+    let doom_array = new Array(questions.length);
+    let desi_array = new Array(questions.length);
+    let inev_array = new Array(questions.length);
+    let adop_array = new Array(questions.length);
     let govt_array = new Array(questions.length);
-    let scty_array = new Array(questions.length);
+    let stat_array = new Array(questions.length);
     var qn = 0; // Question number
     init_question();
     for (var i = 0; i < questions.length; i++) {
-        max_econ += Math.abs(questions[i].effect.econ)
-        max_dipl += Math.abs(questions[i].effect.dipl)
+        max_doom += Math.abs(questions[i].effect.doom)
+        max_desi += Math.abs(questions[i].effect.desi)
+        max_inev += Math.abs(questions[i].effect.inev)
+        max_adop += Math.abs(questions[i].effect.adop)
         max_govt += Math.abs(questions[i].effect.govt)
-        max_scty += Math.abs(questions[i].effect.scty)
+        max_stat += Math.abs(questions[i].effect.stat)
     }
     function init_question() {
         document.getElementById("question-text").innerHTML = questions[qn].question;
@@ -76,10 +80,12 @@ stats"></a></div></noscript>
     }
 
     function next_question(mult) {
-        econ_array[qn] = mult*questions[qn].effect.econ
-        dipl_array[qn] = mult*questions[qn].effect.dipl
+        doom_array[qn] = mult*questions[qn].effect.doom
+        desi_array[qn] = mult*questions[qn].effect.desi
+        inev_array[qn] = mult*questions[qn].effect.inev
+        adop_array[qn] = mult*questions[qn].effect.adop
         govt_array[qn] = mult*questions[qn].effect.govt
-        scty_array[qn] = mult*questions[qn].effect.scty
+        stat_array[qn] = mult*questions[qn].effect.stat
         qn++;
         if (qn < questions.length) {
             init_question();
@@ -101,15 +107,19 @@ stats"></a></div></noscript>
     }
 
     function results() {
-        let final_econ = econ_array.reduce((a, b) => a + b, 0)
-        let final_dipl = dipl_array.reduce((a, b) => a + b, 0)
+        let final_doom = doom_array.reduce((a, b) => a + b, 0)
+        let final_desi = desi_array.reduce((a, b) => a + b, 0)
+        let final_inev = inev_array.reduce((a, b) => a + b, 0)
+        let final_adop = adop_array.reduce((a, b) => a + b, 0)
         let final_govt = govt_array.reduce((a, b) => a + b, 0)
-        let final_scty = scty_array.reduce((a, b) => a + b, 0)
+        let final_stat = stat_array.reduce((a, b) => a + b, 0)
         location.href = `results.html`
-            + `?e=${calc_score(final_econ,max_econ)}`
-            + `&d=${calc_score(final_dipl,max_dipl)}`
-            + `&g=${calc_score(final_govt,max_govt)}`
-            + `&s=${calc_score(final_scty,max_scty)}`
+            + `?do=${calc_score(final_doom,max_doom)}`
+            + `&de=${calc_score(final_desi,max_desi)}`
+            + `&in=${calc_score(final_inev,max_inev)}`
+            + `&ad=${calc_score(final_adop,max_adop)}`
+            + `&go=${calc_score(final_govt,max_govt)}`
+            + `&st=${calc_score(final_stat,max_stat)}`
     }
 </script>
 </body>
