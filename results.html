@@ -22,22 +22,22 @@
 <h2>Doomerism Axis: <span class="weight-300" id="doomerism-label"></span></h2>
 <div class="axis">
     <img id="img-doomer" src="value_images/equality.svg" height="128pt"/>
-    <div class="bar equality" id="bar-doomer"><div class="text-wrapper" id="doomer"></div></div>
-    <div class="bar wealth" id="bar-antidoomer"><div class="text-wrapper" id="antidoomer"></div></div>
+    <div class="bar tradition" id="bar-doomer"><div class="text-wrapper" id="doomer"></div></div>
+    <div class="bar progress" id="bar-antidoomer"><div class="text-wrapper" id="antidoomer"></div></div>
     <img id="img-antidoomer" src="value_images/markets.svg" height="128pt"/>
 </div>
 <h2>Desirability Axis: <span class="weight-300" id="desirability-label"></span></h2>
 <div class="axis">
     <img id="img-desirable" src="value_images/nation.svg" height="128pt"/>
-    <div class="bar might" id="bar-desirable"><div class="text-wrapper" id="desirable"></div></div>
-    <div class="bar peace" id="bar-undesirable"><div class="text-wrapper" id="undesirable"></div></div>
+    <div class="bar tradition" id="bar-desirable"><div class="text-wrapper" id="desirable"></div></div>
+    <div class="bar progress" id="bar-undesirable"><div class="text-wrapper" id="undesirable"></div></div>
     <img id="img-undesirable" src="value_images/globe.svg" height="128pt"/>
 </div>
 <h2>Inevitability Axis: <span class="weight-300" id="inevitability-label"></span></h2>
 <div class="axis">
     <img id="img-inevitable" src="value_images/liberty.svg" height="128pt"/>
-    <div class="bar liberty" id="bar-inevitable"><div class="text-wrapper" id="inevitable"></div></div>
-    <div class="bar authority" id="bar-avoidable"><div class="text-wrapper" id="avoidable"></div></div>
+    <div class="bar tradition" id="bar-inevitable"><div class="text-wrapper" id="inevitable"></div></div>
+    <div class="bar progress" id="bar-avoidable"><div class="text-wrapper" id="avoidable"></div></div>
     <img id="img-avoidable" src="value_images/authority.svg" height="128pt"/>
 </div>
 <h2>Adoption Axis: <span class="weight-300" id="adoption-label"></span></h2>
@@ -206,31 +206,31 @@
         ctx.fillRect(120, 540, 560, 80)
 		ctx.fillRect(120, 660, 560, 80)
         ctx.fillRect(120, 780, 560, 80)
-        ctx.fillStyle="#f44336"
+        ctx.fillStyle="#650094"
         ctx.fillRect(120, 184, 5.6*doomer-2, 72)
-        ctx.fillStyle="#00897b"
+        ctx.fillStyle="#2F9400"
         ctx.fillRect(682-5.6*antidoomer, 184, 5.6*antidoomer-2, 72)
-        ctx.fillStyle="#ff9800"
+        ctx.fillStyle="#650094"
         ctx.fillRect(120, 304, 5.6*desirable-2, 72)
-        ctx.fillStyle="#03a9f4"
+        ctx.fillStyle="#2F9400"
         ctx.fillRect(682-5.6*undesirable, 304, 5.6*undesirable-2, 72)
-        ctx.fillStyle="#ffeb3b"
+        ctx.fillStyle="#650094"
         ctx.fillRect(120, 424, 5.6*inevitable-2, 72)
-        ctx.fillStyle="#3f51b5"
+        ctx.fillStyle="#2F9400"
         ctx.fillRect(682-5.6*avoidable, 424, 5.6*avoidable-2, 72)
-        ctx.fillStyle="#8bc34a"
+        ctx.fillStyle="#650094"
         ctx.fillRect(120, 544, 5.6*useful-2, 72)
-        ctx.fillStyle="#9c27b0"
+        ctx.fillStyle="#2F9400"
         ctx.fillRect(682-5.6*nonuseful, 544, 5.6*nonuseful-2, 72)
-		ctx.fillStyle="#8bc34a"
+		ctx.fillStyle="#650094"
         ctx.fillRect(120, 664, 5.6*regulation-2, 72)
-        ctx.fillStyle="#9c27b0"
+        ctx.fillStyle="#2F9400"
         ctx.fillRect(682-5.6*antireg, 664, 5.6*antireg-2, 72)
-        ctx.fillStyle="#222222"
-		ctx.fillStyle="#8bc34a"
+		ctx.fillStyle="#650094"
         ctx.fillRect(120, 784, 5.6*posthuman-2, 72)
-        ctx.fillStyle="#9c27b0"
+        ctx.fillStyle="#2F9400"
         ctx.fillRect(682-5.6*antishun, 784, 5.6*antishun-2, 72)
+		ctx.fillStyle="#222222"
         ctx.font="700 80px Montserrat"
         ctx.textAlign="left"
         ctx.fillText("8values", 20, 90)
@@ -242,18 +242,18 @@
         if (desirable  > 30) {ctx.fillText(desirable + "%", 130, 357.5)}
         if (inevitable > 30) {ctx.fillText(inevitable + "%", 130, 477.5)}
         if (useful     > 30) {ctx.fillText(useful + "%", 130, 597.5)}
-		if (regulation > 30) {ctx.fillText(regulation + "%", 130, 699.5)}
-        if (posthuman  > 30) {ctx.fillText(posthuman + "%", 130, 819.5)}
+		if (regulation > 30) {ctx.fillText(regulation + "%", 130, 717.5)}
+        if (posthuman  > 30) {ctx.fillText(posthuman + "%", 130, 837.5)}
         ctx.textAlign="right"
-        if (antidoomer     > 30) {ctx.fillText(antidoomer + "%", 670, 237.5)}
-        if (undesirable  > 30) {ctx.fillText(undesirable + "%", 670, 357.5)}
-        if (avoidable > 30) {ctx.fillText(avoidable + "%", 670, 477.5)}
-        if (nonuseful     > 30) {ctx.fillText(nonuseful + "%", 670, 597.5)}
-		if (antireg > 30) {ctx.fillText(antireg + "%", 670, 699.5)}
-        if (antishun  > 30) {ctx.fillText(antishun + "%", 670, 819.5)}
+        if (antidoomer  > 30) {ctx.fillText(antidoomer + "%", 670, 237.5)}
+        if (undesirable > 30) {ctx.fillText(undesirable + "%", 670, 357.5)}
+        if (avoidable   > 30) {ctx.fillText(avoidable + "%", 670, 477.5)}
+        if (nonuseful   > 30) {ctx.fillText(nonuseful + "%", 670, 597.5)}
+		if (antireg     > 30) {ctx.fillText(antireg + "%", 670, 717.5)}
+        if (antishun    > 30) {ctx.fillText(antishun + "%", 670, 837.5)}
 
         ctx.font="300 30px Montserrat"
-        ctx.fillText("8values.github.io", 780, 60)
+        ctx.fillText("AIvalues.github.io", 780, 60)
 		ctx.fillText(version, 780, 90)
         ctx.textAlign="center"
         ctx.fillText("Doomerism Axis: " + document.getElementById("doomerism-label").innerHTML, 400, 175)
