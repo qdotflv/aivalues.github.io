@@ -1,12 +1,12 @@
 <head>
 <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,700|Roboto:400,700" rel="stylesheet">
 <link href='style.css' rel='stylesheet' type='text/css'>
-<title>8values Results</title>
+<title>aivalues Results</title>
 <link rel="icon" type="x-icon" href="icon.png">
 <link rel="shortcut icon" type="x-icon" href="icon.png">
 <meta charset="utf-8">
 <script>
-  version = "Test Edition #1" //Remember to update this before making changes to the test itself!
+  version = "Test Edition #2" //Remember to update this before making changes to the test itself!
 </script>
 </head>
 <script type="application/javascript"
@@ -14,33 +14,47 @@
 </script>
 
 <body>
-<h1>8values</h1>
+<h1>aivalues</h1>
 <hr>
 
 <h1>Results</h1>
 
-<h2>Economic Axis: <span class="weight-300" id="economic-label"></span></h2>
+<h2>Doomerism Axis: <span class="weight-300" id="doomerism-label"></span></h2>
 <div class="axis">
     <img id="img-equality" src="value_images/equality.svg" height="128pt"/>
     <div class="bar equality" id="bar-equality"><div class="text-wrapper" id="equality"></div></div>
     <div class="bar wealth" id="bar-wealth"><div class="text-wrapper" id="wealth"></div></div>
     <img id="img-wealth" src="value_images/markets.svg" height="128pt"/>
 </div>
-<h2>Diplomatic Axis: <span class="weight-300" id="diplomatic-label"></span></h2>
+<h2>Desirability Axis: <span class="weight-300" id="desirability-label"></span></h2>
 <div class="axis">
     <img id="img-might" src="value_images/nation.svg" height="128pt"/>
     <div class="bar might" id="bar-might"><div class="text-wrapper" id="might"></div></div>
     <div class="bar peace" id="bar-peace"><div class="text-wrapper" id="peace"></div></div>
     <img id="img-peace" src="value_images/globe.svg" height="128pt"/>
 </div>
-<h2>Civil Axis: <span class="weight-300" id="state-label"></span></h2>
+<h2>Inevitability Axis: <span class="weight-300" id="inevitability-label"></span></h2>
 <div class="axis">
     <img id="img-liberty" src="value_images/liberty.svg" height="128pt"/>
     <div class="bar liberty" id="bar-liberty"><div class="text-wrapper" id="liberty"></div></div>
     <div class="bar authority" id="bar-authority"><div class="text-wrapper" id="authority"></div></div>
     <img id="img-authority" src="value_images/authority.svg" height="128pt"/>
 </div>
-<h2>Societal Axis: <span class="weight-300" id="society-label"></span></h2>
+<h2>Adoption Axis: <span class="weight-300" id="adoption-label"></span></h2>
+<div class="axis">
+    <img id="img-tradition" src="value_images/tradition.svg" height="128pt"/>
+    <div class="bar tradition" id="bar-tradition"><div class="text-wrapper" id="tradition"></div></div>
+    <div class="bar progress" id="bar-progress"><div class="text-wrapper" id="progress"></div></div>
+    <img id="img-progress" src="value_images/progress.svg" height="128pt"/>
+</div>
+<h2>Government Axis: <span class="weight-300" id="government-label"></span></h2>
+<div class="axis">
+    <img id="img-tradition" src="value_images/tradition.svg" height="128pt"/>
+    <div class="bar tradition" id="bar-tradition"><div class="text-wrapper" id="tradition"></div></div>
+    <div class="bar progress" id="bar-progress"><div class="text-wrapper" id="progress"></div></div>
+    <img id="img-progress" src="value_images/progress.svg" height="128pt"/>
+</div>
+<h2>Status Axis: <span class="weight-300" id="status-label"></span></h2>
 <div class="axis">
     <img id="img-tradition" src="value_images/tradition.svg" height="128pt"/>
     <div class="bar tradition" id="bar-tradition"><div class="text-wrapper" id="tradition"></div></div>
@@ -91,10 +105,12 @@ stats"></a></div></noscript>
         }
     }
 
-    econArray = ["Communist","Socialist","Social","Centrist","Market","Capitalist","Laissez-Faire"]
-    diplArray = ["Cosmopolitan","Internationalist","Peaceful","Balanced","Patriotic","Nationalist","Chauvinist"]
-    govtArray = ["Anarchist","Libertarian","Liberal","Moderate","Statist","Authoritarian","Totalitarian"]
-    sctyArray = ["Revolutionary","Very Progressive","Progressive","Neutral","Traditional","Very Traditional","Reactionary"]
+    doomArray = ["World-Ending","Doomer","Weak Doomer","Neutral","Weak Anti-Doomer","Anti-Doomer","Extreme Anti-Doomer"]
+    desiArray = ["Utopian","Desirable","Slightly Desirable","Neutral","Slightly Undesirable","Undesirable","Extremely Undesirable"]
+    inevArray = ["Extreme Inevitability","Inevitability","Slight Inevitability","Neutral","Slightly Avoidable","Avoidable","Nothing Ever Happens"]
+    adopArray = ["Mass Usage","Pro-Adoption","Slight Pro-Adoption","Neutral","Slight Anti-Adoption","Anti-Adoption","No Usage"]
+	govtArray = ["Mass Regulation","Pro-Regulation","Slight Pro-Regulation","Neutral","Slight Anti-Regulation","Anti-Regulation","No Regulation"]
+    statArray = ["Posthumanist","Pro-Status","Slight Pro-Status","Neutral","Slight Anti-Status","Anti-Status","AI Shunner"]
 
     function setLabel(val,ary) {
         if (val > 100) { return "" } else
@@ -108,28 +124,38 @@ stats"></a></div></noscript>
         	{return ""}
     }
 
-    equality  = getQueryVariable("e")
-    peace     = getQueryVariable("d")
-    liberty   = getQueryVariable("g")
-    progress  = getQueryVariable("s")
-    wealth    = (100 - equality).toFixed(1)
-    might     = (100 - peace   ).toFixed(1)
-    authority = (100 - liberty ).toFixed(1)
-    tradition = (100 - progress).toFixed(1)
+    doomer      = getQueryVariable("do")
+    desirable   = getQueryVariable("de")
+    inevitable  = getQueryVariable("in")
+    useful      = getQueryVariable("ad")
+    regulation  = getQueryVariable("go")
+    posthuman   = getQueryVariable("st")
+    antidoomer  = (100 - doomer    ).toFixed(1)
+    undesirable = (100 - desirable ).toFixed(1)
+    avoidable   = (100 - inevitable).toFixed(1)
+    nonuseful   = (100 - useful    ).toFixed(1)
+    antireg     = (100 - regulation).toFixed(1)
+    antishun    = (100 - posthuman ).toFixed(1)
+	
+    setBarValue("doomer", doomer)
+    setBarValue("desirable", desirable)
+    setBarValue("inevitable", inevitable)
+    setBarValue("useful", useful)
+    setBarValue("regulation", regulation)
+    setBarValue("posthuman", posthuman)
+    setBarValue("antidoomer", antidoomer)
+    setBarValue("undesirable", undesirable)
+	setBarValue("avoidable", avoidable)
+    setBarValue("nonuseful", nonuseful)
+    setBarValue("antireg", antireg)
+    setBarValue("antishun", antishun)
 
-    setBarValue("equality", equality)
-    setBarValue("wealth", wealth)
-    setBarValue("peace", peace)
-    setBarValue("might", might)
-    setBarValue("liberty", liberty)
-    setBarValue("authority", authority)
-    setBarValue("progress", progress)
-    setBarValue("tradition", tradition)
-
-    document.getElementById("economic-label").innerHTML = setLabel(equality, econArray)
-    document.getElementById("diplomatic-label").innerHTML = setLabel(peace, diplArray)
-    document.getElementById("state-label").innerHTML = setLabel(liberty, govtArray)
-    document.getElementById("society-label").innerHTML = setLabel(progress, sctyArray)
+    document.getElementById("doomerism-label").innerHTML = setLabel(doomer, doomArray)
+    document.getElementById("desirability-label").innerHTML = setLabel(desirable, desiArray)
+    document.getElementById("inevitability-label").innerHTML = setLabel(inevitable, inevArray)
+    document.getElementById("adoption-label").innerHTML = setLabel(useful, adopArray)
+    document.getElementById("government-label").innerHTML = setLabel(regulation, govtArray)
+    document.getElementById("status-label").innerHTML = setLabel(posthuman, statArray)
 
     ideology = ""
     ideodist = Infinity
