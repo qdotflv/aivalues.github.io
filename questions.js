@@ -27,7 +27,7 @@ questions = [
             "doom": 10,
             "desi": -5,
             "inev": 0,
-            "adop": -5
+            "adop": -5,
             "govt": 0,
             "stat": -10
         }
