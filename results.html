@@ -6,7 +6,7 @@
 <link rel="shortcut icon" type="x-icon" href="icon.png">
 <meta charset="utf-8">
 <script>
-  version = "Test Edition #2" //Remember to update this before making changes to the test itself!
+  version = "Test Edition #1" //Remember to update this before making changes to the test itself!
 </script>
 </head>
 <script type="application/javascript"
@@ -145,10 +145,12 @@
     ideodist = Infinity
     for (var i = 0; i < ideologies.length; i++) {
         dist = 0
-        dist += Math.pow(Math.abs(ideologies[i].stats.econ - equality), 2)
-        dist += Math.pow(Math.abs(ideologies[i].stats.govt - liberty), 2)
-        dist += Math.pow(Math.abs(ideologies[i].stats.dipl - peace), 1.73856063)
-        dist += Math.pow(Math.abs(ideologies[i].stats.scty - progress), 1.73856063)
+        dist += Math.pow(Math.abs(ideologies[i].stats.doom - doomer), 1.6)
+        dist += Math.pow(Math.abs(ideologies[i].stats.desi - desirable), 2)
+        dist += Math.pow(Math.abs(ideologies[i].stats.inev - inevitable), 1.7)
+        dist += Math.pow(Math.abs(ideologies[i].stats.adop - useful), 1.7)
+		dist += Math.pow(Math.abs(ideologies[i].stats.govt - regulation), 1.5)
+        dist += Math.pow(Math.abs(ideologies[i].stats.stat - posthuman), 1.8)
         if (dist < ideodist) {
             ideology = ideologies[i].name
             ideodist = dist
