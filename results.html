@@ -54,7 +54,7 @@
     <div class="bar progress" id="bar-antireg"><div class="text-wrapper" id="antireg"></div></div>
     <img id="img-antireg" src="value_images/progress.svg" height="128pt"/>
 </div>
-<h2>Status Axis: <span class="weight-300" id="status-label"></span></h2>
+<h2>Interpersonal Axis: <span class="weight-300" id="status-label"></span></h2>
 <div class="axis">
     <img id="img-posthuman" src="value_images/tradition.svg" height="128pt"/>
     <div class="bar tradition" id="bar-posthuman"><div class="text-wrapper" id="posthuman"></div></div>
@@ -94,7 +94,7 @@
     inevArray = ["Extreme Inevitability","Inevitability","Slight Inevitability","Neutral","Slightly Avoidable","Avoidable","Nothing Ever Happens"]
     adopArray = ["Mass Usage","Pro-Adoption","Slight Pro-Adoption","Neutral","Slight Anti-Adoption","Anti-Adoption","No Usage"]
 	govtArray = ["Mass Regulation","Pro-Regulation","Slight Pro-Regulation","Neutral","Slight Anti-Regulation","Anti-Regulation","No Regulation"]
-    statArray = ["Posthumanist","Pro-Status","Slight Pro-Status","Neutral","Slight Anti-Status","Anti-Status","AI Shunner"]
+    statArray = ["Posthumanist","Pro-Integration","Slight Pro-Integration","Neutral","Slight Anti-Integration","Anti-Integration","AI Shunner"]
 
     function setLabel(val,ary) {
         if (val > 100) { return "" } else
@@ -262,7 +262,7 @@
         ctx.fillText("Inevitability Axis: " + document.getElementById("inevitability-label").innerHTML, 400, 415)
         ctx.fillText("Adoption Axis: " + document.getElementById("adoption-label").innerHTML, 400, 535)
         ctx.fillText("Government Axis: " + document.getElementById("government-label").innerHTML, 400, 655)
-        ctx.fillText("Status Axis: " + document.getElementById("status-label").innerHTML, 400, 775)		
+        ctx.fillText("Interpersonal Axis: " + document.getElementById("status-label").innerHTML, 400, 775)		
 
         document.getElementById("banner").src = c.toDataURL();
     }
