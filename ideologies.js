@@ -1,35 +1,46 @@
 ideologies = [
     {
-        "name": "Blank Ideology 1",
+        "name": "Mark Zuckerberg",
         "stats": {
-            "doom": 100,
-            "desi": 100,
-            "inev": 100,
-            "adop": 100,
-            "govt": 100,
-            "stat": 100
+            "doom": 25.0,
+            "desi": 76.0,
+            "inev": 47.6,
+            "adop": 69.4,
+            "govt": 26.2,
+            "stat": 70.6
         }
     },
         {
-        "name": "Blank Ideology 2",
+        "name": "Pope Leo XIV",
         "stats": {
-            "doom": 50,
-            "desi": 50,
-            "inev": 50,
-            "adop": 50,
-            "govt": 50,
-            "stat": 50
+            "doom": 85.7,
+            "desi": 11.5,
+            "inev": 27.4,
+            "adop": 10.5,
+            "govt": 85.7,
+            "stat": 11.3
         }
     },
       {
-        "name": "Blank Ideology 3",
+        "name": "Greta Thunberg",
         "stats": {
-            "doom": 0,
-            "desi": 0,
-            "inev": 0,
-            "adop": 0,
-            "govt": 0,
-            "stat": 0
+            "doom": 70.2,
+            "desi": 29.2,
+            "inev": 53.6,
+            "adop": 29.0,
+            "govt": 78.6,
+            "stat": 42.9
+        }
+    }, 
+          {
+        "name": "Zohran Mamdani",
+        "stats": {
+            "doom": 76.2,
+            "desi": 12.5,
+            "inev": 44.0,
+            "adop": 14.5,
+            "govt": 81.0,
+            "stat": 29.8
         }
     }, 
 ];
