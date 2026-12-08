@@ -43,4 +43,15 @@ ideologies = [
             "stat": 29.8
         }
     }, 
+              {
+        "name": "Elon Musk",
+        "stats": {
+            "doom": 56.0,
+            "desi": 61.5,
+            "inev": 71.4,
+            "adop": 75.0,
+            "govt": 35.7,
+            "stat": 46.4
+        }
+    }, 
 ];
