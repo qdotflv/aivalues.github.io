@@ -54,4 +54,15 @@ ideologies = [
             "stat": 46.4
         }
     }, 
+                 {
+        "name": "Genghis Khan",
+        "stats": {
+            "doom": 75.0,
+            "desi": 22.9,
+            "inev": 23.8,
+            "adop": 18.5,
+            "govt": 89.3,
+            "stat": 14.3
+        }
+    }, 
 ];
