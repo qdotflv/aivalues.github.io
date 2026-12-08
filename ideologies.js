@@ -76,4 +76,15 @@ ideologies = [
             "stat": 52.4
         }
     }, 
+                         {
+        "name": "Paris Hilton",
+        "stats": {
+            "doom": 65.5,
+            "desi": 47.9,
+            "inev": 50.0,
+            "adop": 41.1,
+            "govt": 73.8,
+            "stat": 36.9
+        }
+    }, 
 ];
