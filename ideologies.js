@@ -87,4 +87,15 @@ ideologies = [
             "stat": 36.9
         }
     }, 
+                             {
+        "name": "Marc Andreessen",
+        "stats": {
+            "doom": 19.0,
+            "desi": 77.1,
+            "inev": 50.0,
+            "adop": 73.4,
+            "govt": 31.0,
+            "stat": 65.5
+        }
+    }, 
 ];
