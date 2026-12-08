@@ -65,4 +65,15 @@ ideologies = [
             "stat": 14.3
         }
     }, 
+                     {
+        "name": "Peter Thiel",
+        "stats": {
+            "doom": 42.9,
+            "desi": 54.2,
+            "inev": 60.7,
+            "adop": 64.5,
+            "govt": 26.2,
+            "stat": 52.4
+        }
+    }, 
 ];
