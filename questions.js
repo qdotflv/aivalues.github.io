@@ -99,7 +99,7 @@ questions = [
         }
     },
         {
-        "question": "AI will free up time for workers to persue hobbies.",
+        "question": "AI will free up time for workers to pursue hobbies.",
         "effect": {
             "doom": -5,
             "desi": 10,
